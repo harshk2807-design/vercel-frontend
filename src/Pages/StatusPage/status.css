@@ -1,0 +1,92 @@
+.statusPage {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.statusPageWorkDiv {
+    width: 70%;
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.statusBar {
+    width: 70%;
+    display: flex;
+
+}
+
+.statusTitle {
+    width: 50%;
+    border: 1px solid #3ac6bc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 0px;
+    font-size: medium;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+.activeBarStatus {
+    background-color: #3ac6bc;
+    color: white;
+    cursor: pointer;
+}
+
+.statusList {
+    width: 100%;
+    flex-direction: column;
+    display: flex;
+    margin-top: 40px;
+}
+
+.statusRowList {
+    display: flex;
+    border: 1px solid;
+    justify-content: space-between;
+    padding: 5px 0px;
+    margin-bottom: 15px;
+}
+
+.statusName {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+
+.statusDetails {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.statusBtns {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.statusDrName {
+    font-size: 14px;
+}
+
+.icons {
+    font-size: 14px;
+    display: flex;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+
+
+}

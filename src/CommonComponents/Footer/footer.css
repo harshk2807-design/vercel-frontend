@@ -1,0 +1,19 @@
+.footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(184, 229, 229);
+    padding: 10px 0;
+}
+
+.colFooter {
+    flex-direction: column;
+    display: flex;
+    margin: 10px 0px;
+}
+
+.footer-anchor {
+    color: black;
+    text-decoration: none;
+}

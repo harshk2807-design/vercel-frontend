@@ -1,0 +1,323 @@
+/* ===========================
+   GENERAL PAGE STYLING
+=========================== */
+.prescription {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #f9fafb;
+    padding: 20px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.pdfdownBtn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.pdfdownBtn:hover {
+    background-color: #0056b3;
+}
+
+/* ===========================
+   PDF AREA — FIXED CENTERED WIDTH
+=========================== */
+.pressdownload {
+    background: #ffffff;
+    width: 190mm;
+    /* ✅ slightly smaller than 210mm to avoid cutoff */
+    min-height: 280mm;
+    padding: 15mm 12mm;
+    /* ✅ balanced left-right padding */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    color: #000;
+    overflow: visible !important;
+    margin: 0 auto;
+    /* ✅ centers perfectly */
+    box-sizing: border-box;
+}
+
+#pdfdownload {
+    width: 190mm !important;
+    margin: 0 auto;
+    background: #fff;
+    overflow: visible !important;
+}
+
+/* ===========================
+   HEADER SECTION
+=========================== */
+.header-logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.presc-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 2px solid #007bff;
+}
+
+.lab-info {
+    flex: 1;
+    text-align: center;
+    color: #007bff;
+    line-height: 1.4;
+}
+
+.lab-name {
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.lab-address {
+    font-size: 14px;
+    color: #333;
+}
+
+.lab-contact {
+    font-size: 13px;
+    color: #555;
+}
+
+.doctor-info {
+    text-align: right;
+    font-size: 13px;
+    color: #333;
+    line-height: 1.4;
+}
+
+/* ===========================
+   PATIENT INFO SECTION
+=========================== */
+.patient-info {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #007bff;
+    border-radius: 8px;
+    padding: 8px 12px;
+    background: #f1f7ff;
+}
+
+.patient-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.detail-group {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #007bff;
+}
+
+.detail-value {
+    color: #333;
+}
+
+/* ===========================
+   TEST RESULT SECTIONS
+=========================== */
+.test-result-section {
+    margin-top: 15px;
+    page-break-inside: avoid;
+}
+
+.test-section-title {
+    background: #007bff;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+/* ======= Table ======= */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-bottom: 10px;
+    table-layout: fixed;
+}
+
+.table th,
+.table td {
+    border: 1px solid #ddd;
+    padding: 6px 8px;
+    text-align: left;
+    word-wrap: break-word;
+}
+
+.table th {
+    background: #007bff;
+    color: #fff;
+    font-weight: 600;
+}
+
+.table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* ===========================
+   CLINICAL SIGNIFICANCE
+=========================== */
+.clinical-significance-section {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #333;
+    line-height: 1.5;
+    page-break-inside: avoid;
+}
+
+.clinical-title {
+    font-weight: 600;
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+.clinical-description p {
+    margin: 0 0 4px;
+    text-align: justify;
+}
+
+/* ===========================
+   SECTION SEPARATOR
+=========================== */
+.section-separator {
+    border-bottom: 1px dashed #ccc;
+    margin: 15px 0;
+}
+
+/* ===========================
+   FOOTER SECTION
+=========================== */
+.footer-prescription {
+    margin-top: 25px;
+    border-top: 1px solid #007bff;
+    padding-top: 8px;
+    font-size: 13px;
+    color: #333;
+}
+
+.examinedby {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.signature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.signature-label {
+    font-weight: 600;
+    color: #007bff;
+}
+
+.signature-value {
+    margin-top: 2px;
+    font-size: 13px;
+}
+
+.technician-info {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    font-size: 12px;
+}
+
+/* ===========================
+   PAGE BREAK CONTROL
+=========================== */
+.test-result-section,
+.table-container,
+.clinical-significance-section {
+    page-break-inside: avoid;
+}
+
+.page-break {
+    page-break-before: always;
+}
+
+/* ===========================
+   PRINT VIEW
+=========================== */
+@media print {
+    body {
+        -webkit-print-color-adjust: exact;
+    }
+
+    .pdfdownBtn {
+        display: none;
+    }
+
+    .pressdownload {
+        box-shadow: none;
+        border: none;
+        background: #fff;
+        width: 190mm;
+        margin: 0 auto;
+        padding: 15mm 12mm;
+    }
+
+    #pdfdownload {
+        page-break-after: always;
+    }
+}
+
+/* ===========================
+   RESPONSIVE FIX
+=========================== */
+@media screen and (max-width: 768px) {
+    .pressdownload {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .header-logos {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .doctor-info {
+        text-align: center;
+    }
+
+    .table {
+        font-size: 12px;
+    }
+}

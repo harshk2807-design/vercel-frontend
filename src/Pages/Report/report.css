@@ -1,0 +1,314 @@
+/* Report Page Container */
+.report-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 80px;
+    padding: 20px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.reportDiv {
+    width: 95%;
+    max-width: 1400px;
+    border: 2px solid #3ac6bc;
+    background: linear-gradient(to bottom, #ffffff, #f8fdff);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Information */
+.report-infos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #3ac6bc;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.report-info {
+    font-weight: 600;
+    font-size: 18px;
+    color: #2c3e50;
+    padding: 8px 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #3ac6bc;
+}
+
+.report-inputBlock {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 30px;
+}
+
+/* Main Test Title */
+.report-tests {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.nameofTest {
+    font-weight: 700;
+    font-size: 28px;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #3ac6bc, #2c3e50);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(58, 198, 188, 0.3);
+}
+
+/* Test Section Container */
+.test-section {
+    margin-bottom: 50px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    border: 2px solid #e9ecef;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.test-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    background: linear-gradient(to bottom, #3ac6bc, #3498db);
+    border-radius: 12px 0 0 12px;
+}
+
+/* Section Header */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px dashed #e9ecef;
+}
+
+.section-name-input {
+    flex: 1;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 15px 20px;
+    border: 2px solid #3ac6bc;
+    border-radius: 8px;
+    background: #f8fdff;
+    color: #2c3e50;
+    transition: all 0.3s ease;
+}
+
+.remove-section-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Parameters Table */
+.parameters-table {
+    margin: 25px 0;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr 0.8fr;
+    gap: 12px;
+    padding: 18px 20px;
+    background: linear-gradient(135deg, #3ac6bc, #3498db);
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.parameter-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr 0.8fr;
+    gap: 12px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f1f2f6;
+    align-items: center;
+}
+
+.param-input {
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #fafbfc;
+}
+
+/* Add Parameter Button */
+.add-param-btn {
+    background: linear-gradient(135deg, #27ae60, #219a52);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+/* --- Description Editor (updated) --- */
+.description-section {
+    margin-top: 20px;
+    background: #ffffff;
+    border: 2px solid #3ac6bc;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.description-label {
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toolbar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.toolbar button {
+    background: linear-gradient(135deg, #f1f2f6, #e9ecef);
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.toolbar button:hover {
+    background: linear-gradient(135deg, #e0e0e0, #d5d5d5);
+    transform: translateY(-1px);
+}
+
+.description-editor {
+    width: 100%;
+    min-height: 140px;
+    border: 2px solid #d1d8e0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    background-color: #fafbfc;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    /* preserve line breaks */
+    word-wrap: break-word;
+    outline: none;
+    caret-color: #2c3e50;
+    box-sizing: border-box;
+}
+
+.description-editor:focus {
+    background: #ffffff;
+    border-color: #3ac6bc;
+    box-shadow: 0 0 0 3px rgba(58, 198, 188, 0.15);
+}
+
+/* This ensures inside formatting (only visual while editing) looks consistent */
+.description-editor b,
+.description-editor strong {
+    font-weight: bold;
+}
+
+.description-editor u {
+    text-decoration: underline;
+}
+
+.description-editor i,
+.description-editor em {
+    font-style: italic;
+}
+
+/* Preview area not necessary, but if you want to show saved plain text, use this */
+.description-preview {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed #e6eef0;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* Section Separator */
+.section-separator {
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #3ac6bc, #3498db, #3ac6bc, transparent);
+    margin: 40px 0;
+    border-radius: 3px;
+    opacity: 0.7;
+}
+
+/* Action Buttons Container */
+.action-buttons-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 3px solid #3ac6bc;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.add-section-btn,
+.generate-report-btn {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .parameter-row {
+        grid-template-columns: 1fr;
+    }
+
+    .table-header {
+        display: none;
+    }
+}
